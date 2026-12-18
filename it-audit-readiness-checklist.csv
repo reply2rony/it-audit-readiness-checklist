@@ -1,0 +1,9 @@
+area,evidence_item,owner,review_cycle,status,notes
+access-management,Sample: active user list export,IT support lead,quarterly,ready,Example row only
+access-management,Sample: leaver access-removal records,IT support lead,monthly,in-progress,Example row only
+change-management,Sample: approved change log,Systems admin,monthly,ready,Example row only
+backup-recovery,Sample: backup success log,Systems admin,monthly,ready,Example row only
+backup-recovery,Sample: restore-test record,Systems admin,quarterly,not-started,Example row only
+patching,Sample: patch coverage report,IT support lead,monthly,in-progress,Example row only
+policies,"Sample: information security policy (approved, dated)",IT manager,yearly,ready,Example row only
+policies,Sample: acceptable-use acknowledgement records,HR / IT,yearly,not-applicable,Example row only
